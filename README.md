@@ -20,6 +20,8 @@
 
 **base 路径配置：** 根据 `NODE_ENV` 动态设置，开发环境为 `/`，生产环境为 `/build-uniapp/`，兼容本地开发和 GitHub Pages 部署。
 
+**依赖安装：** `.github/workflows/deploy-h5.yml` 用 `npm ci` 按 `package-lock.json` 锁定安装。该文件必须提交到仓库，否则 CI 会按 `package.json` 的 `^` 范围重新解析版本，导致线上构建和本地不一致。
+
 ## 功能
 
 - API 测试页面（百度新闻、淘宝搜索提示）
