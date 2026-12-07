@@ -5,6 +5,7 @@
       <text class="title">{{ title }}</text>
     </view>
     <button class="nav-btn" @click="goToTestApi">API 测试页面</button>
+    <button class="nav-btn" @click="goToCfSamsara">CF 轮回抽奖</button>
   </view>
 </template>
 
@@ -20,6 +21,11 @@ export default {
     goToTestApi() {
       uni.navigateTo({
         url: '/pages/test-api/index'
+      });
+    },
+    goToCfSamsara() {
+      uni.navigateTo({
+        url: '/pages/cf-samsara/index'
       });
     }
   },

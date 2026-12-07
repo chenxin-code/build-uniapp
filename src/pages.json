@@ -17,6 +17,12 @@
       "style": {
         "navigationBarTitleText": "网页"
       }
+    },
+    {
+      "path": "pages/cf-samsara/index",
+      "style": {
+        "navigationBarTitleText": "CF 轮回抽奖"
+      }
     }
   ],
   "globalStyle": {

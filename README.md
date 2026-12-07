@@ -20,11 +20,12 @@
 
 **base 路径配置：** 根据 `NODE_ENV` 动态设置，开发环境为 `/`，生产环境为 `/build-uniapp/`，兼容本地开发和 GitHub Pages 部署。
 
-**依赖安装：** `.github/workflows/deploy-h5.yml` 用 `npm ci` 按 `package-lock.json` 锁定安装。该文件必须提交到仓库，否则 CI 会按 `package.json` 的 `^` 范围重新解析版本，导致线上构建和本地不一致。
+**依赖安装：** `.github/workflows/deploy-h5.yml` 用 `npm install` 安装依赖。建议保持 `package-lock.json` 提交到仓库，避免 CI 按 `package.json` 的 `^` 范围重新解析版本、导致线上构建和本地不一致。
 
 ## 功能
 
 - API 测试页面（百度新闻、淘宝搜索提示）
+- CF 轮回抽奖页面（4×4 轮盘奖池、跑马灯抽奖动画、权重概率、斐波那契钥匙消耗、自选武器格）
 - 统一使用 `uni.request` 进行网络请求，全平台兼容
 - 开发环境通过 Vite proxy 解决跨域，生产环境直接请求目标 URL
 - 弹窗展示表格数据，支持链接跳转（H5 新窗口打开，小程序 web-view）
